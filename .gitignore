@@ -1,0 +1,31 @@
+# Environment / secrets
+.env
+*.env
+
+# SimpleTexting session (contains live tokens)
+simpletexting_session.json
+
+# Google auth tokens
+token.json
+credentials.json
+*-token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
